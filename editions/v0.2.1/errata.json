@@ -1,0 +1,191 @@
+{
+  "base_version": "0.2.0",
+  "version": "0.2.1",
+  "base_version_doi": "10.5281/zenodo.24443453",
+  "base_archive_sha256": "5459ca64f81787bad9af47023236a4ab0dd50851efffbfbde2d64bccfacf53ca",
+  "concept_doi": "10.5281/zenodo.24442807",
+  "editor": "Chu, Chen-Yu",
+  "scope": "Non-blind AI review of the listed glyphs only. No human or expert verification.",
+  "position_convention": "Zero-based, end-exclusive Unicode codepoint ranges in each complete JSON text unit, including marks. Boxes give approximate column positions in the identified image, left/top inclusive, right/bottom exclusive.",
+  "source_image_definition": "Page rendered at 180 dpi from the fixed PDF in source_reference. Glyphs were also compared with the embedded JPEG image on the same PDF page.",
+  "entries": [
+    {
+      "id": "C001",
+      "frame": 65,
+      "unit": "f065-R-04",
+      "start": 8,
+      "end": 9,
+      "before": "活",
+      "after": "流",
+      "candidate": "流",
+      "decision": "採用",
+      "reason": "「動」上字左作水旁，右下分筆，一筆直下，一筆向右折出，未見「舌」下的口框。",
+      "source_image_sha256": "e669e84f188580961d157a7393f42a8e7d5f38d2388e517aece008f896d02bd6",
+      "source_image": "https://upload.wikimedia.org/wikipedia/commons/b/bf/NCL-06120_%E4%B9%9D%F0%AA%BC%87%E5%85%88%E7%94%9F%E9%86%AB%E6%A1%88.pdf#page=65",
+      "image_size": [
+        767,
+        530
+      ],
+      "bbox_xyxy": [
+        500,
+        113,
+        523,
+        474
+      ],
+      "bbox_scope": "approximate column"
+    },
+    {
+      "id": "C002",
+      "frame": 65,
+      "unit": "f065-R-04",
+      "start": 13,
+      "end": 14,
+      "before": "去",
+      "after": "淡",
+      "candidate": "淡",
+      "decision": "採用",
+      "reason": "「紅痰已」下字左有獨立長筆，右部上下兩組斜筆相疊，與本欄「痰」的內部相近。",
+      "source_image_sha256": "e669e84f188580961d157a7393f42a8e7d5f38d2388e517aece008f896d02bd6",
+      "source_image": "https://upload.wikimedia.org/wikipedia/commons/b/bf/NCL-06120_%E4%B9%9D%F0%AA%BC%87%E5%85%88%E7%94%9F%E9%86%AB%E6%A1%88.pdf#page=65",
+      "image_size": [
+        767,
+        530
+      ],
+      "bbox_xyxy": [
+        500,
+        113,
+        523,
+        474
+      ],
+      "bbox_scope": "approximate column"
+    },
+    {
+      "id": "C003",
+      "frame": 74,
+      "unit": "f074-R-02",
+      "start": 14,
+      "end": 15,
+      "before": "慾",
+      "after": "欲",
+      "candidate": "欲",
+      "decision": "採用",
+      "reason": "「以」與「竭」之間左部收口，右部作欠，撇捺下方即接「竭」，未見另起的心底。",
+      "source_image_sha256": "4da0ebe2fd8c54bef35ab54be8fc9a819aa45d7e9e2fed06ab382104392b7a36",
+      "source_image": "https://upload.wikimedia.org/wikipedia/commons/b/bf/NCL-06120_%E4%B9%9D%F0%AA%BC%87%E5%85%88%E7%94%9F%E9%86%AB%E6%A1%88.pdf#page=74",
+      "image_size": [
+        773,
+        531
+      ],
+      "bbox_xyxy": [
+        553,
+        114,
+        578,
+        474
+      ],
+      "bbox_scope": "approximate column"
+    },
+    {
+      "id": "C004",
+      "frame": 126,
+      "unit": "f126-R-03",
+      "start": 18,
+      "end": 19,
+      "before": "所",
+      "after": "而",
+      "candidate": "而",
+      "decision": "採用",
+      "reason": "「者」下見一短橫，下面是橫折及框內直筆，與同欄「床」下的「而」對應。",
+      "source_image_sha256": "189b253034b780d758fb5e6af237da1b7143140d78631542322ff9ce78d79695",
+      "source_image": "https://upload.wikimedia.org/wikipedia/commons/b/bf/NCL-06120_%E4%B9%9D%F0%AA%BC%87%E5%85%88%E7%94%9F%E9%86%AB%E6%A1%88.pdf#page=126",
+      "image_size": [
+        770,
+        530
+      ],
+      "bbox_xyxy": [
+        523,
+        113,
+        548,
+        472
+      ],
+      "bbox_scope": "approximate column"
+    },
+    {
+      "id": "C005",
+      "frame": 126,
+      "unit": "f126-R-03",
+      "start": 19,
+      "end": 20,
+      "before": "笑",
+      "after": "必",
+      "candidate": "必",
+      "decision": "採用",
+      "reason": "欄末一長撇斜穿中部，兩側有點，與同欄「倒」上的「必」相近，未見竹頭。",
+      "source_image_sha256": "189b253034b780d758fb5e6af237da1b7143140d78631542322ff9ce78d79695",
+      "source_image": "https://upload.wikimedia.org/wikipedia/commons/b/bf/NCL-06120_%E4%B9%9D%F0%AA%BC%87%E5%85%88%E7%94%9F%E9%86%AB%E6%A1%88.pdf#page=126",
+      "image_size": [
+        770,
+        530
+      ],
+      "bbox_xyxy": [
+        523,
+        113,
+        548,
+        472
+      ],
+      "bbox_scope": "approximate column"
+    },
+    {
+      "id": "C006",
+      "frame": 126,
+      "unit": "f126-L-04",
+      "start": 12,
+      "end": 13,
+      "before": "肯",
+      "after": "有",
+      "candidate": "有",
+      "decision": "採用",
+      "reason": "「果」下字一長斜筆自右上撇下，下接窄月形，與同面第七欄「有他」的「有」相近，未見止頭。",
+      "source_image_sha256": "189b253034b780d758fb5e6af237da1b7143140d78631542322ff9ce78d79695",
+      "source_image": "https://upload.wikimedia.org/wikipedia/commons/b/bf/NCL-06120_%E4%B9%9D%F0%AA%BC%87%E5%85%88%E7%94%9F%E9%86%AB%E6%A1%88.pdf#page=126",
+      "image_size": [
+        770,
+        530
+      ],
+      "bbox_xyxy": [
+        213,
+        118,
+        236,
+        474
+      ],
+      "bbox_scope": "approximate column"
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "Q001",
+      "frame": 126,
+      "unit": "f126-L-03",
+      "start": 11,
+      "end": 12,
+      "before": "存",
+      "after": "存",
+      "candidate": "奇",
+      "decision": "維持前讀，待核",
+      "reason": "「於」下字下方可見長鉤及一回筆，上部斜筆連成一片，無法確辨「奇」上部及口框。暫留前讀，候核。",
+      "source_image_sha256": "189b253034b780d758fb5e6af237da1b7143140d78631542322ff9ce78d79695",
+      "source_image": "https://upload.wikimedia.org/wikipedia/commons/b/bf/NCL-06120_%E4%B9%9D%F0%AA%BC%87%E5%85%88%E7%94%9F%E9%86%AB%E6%A1%88.pdf#page=126",
+      "image_size": [
+        770,
+        530
+      ],
+      "bbox_xyxy": [
+        236,
+        118,
+        260,
+        474
+      ],
+      "bbox_scope": "approximate column"
+    }
+  ],
+  "metadata_corrections": []
+}

@@ -1,0 +1,43 @@
+{
+  "cff-version": "1.2.0",
+  "type": "dataset",
+  "title": "九𪼇先生醫案(1898 年跋,臺灣國家圖書館 06120) / Jiu 𪼇 xian sheng yi an [Medical Case Records of Master Jiu 𪼇]: Transcription Dataset",
+  "version": "0.2.1",
+  "message": "Please cite this dataset version and source copy.",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914",
+      "website": "https://github.com/poplolioi11"
+    }
+  ],
+  "repository-code": "https://github.com/poplolioi11/ncl-06120-jiu-xiansheng-yian",
+  "keywords": [
+    "九𪼇先生醫案",
+    "醫案",
+    "複診",
+    "清代醫學史",
+    "國家圖書館",
+    "medical case records",
+    "clinical follow-up",
+    "Qing medical manuscripts",
+    "醫療紀錄",
+    "Medical records",
+    "病患照護",
+    "Patient care",
+    "中國醫學",
+    "Chinese medicine",
+    "History of Medicine",
+    "醫學史",
+    "History of Chinese medicine",
+    "中國醫學史",
+    "Late Qing medicine",
+    "晚清醫療",
+    "複診追蹤",
+    "Medical manuscripts",
+    "醫學寫本",
+    "Medical history of China"
+  ],
+  "url": "https://github.com/poplolioi11/ncl-06120-jiu-xiansheng-yian/releases/tag/v0.2.1"
+}
